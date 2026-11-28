@@ -4,7 +4,6 @@ A guide website for PUMB+ (Pump Plus), a simple programming language for buildin
 
 This repository is a demo: the site shows what the language is and how it works. The page itself is written in PUMB+ and runs directly in the browser, with no installation or build step.
 
-Live site: https://pumb-programming-language.github.io/PUMB-Information-Web-Service/
 
 ## How it works
 1. A program is written in PUMB+ (a plain text file).
